@@ -1,0 +1,9 @@
+{
+  "buildCommand": "cd lmagroum && npm run build",
+  "installCommand": "cd lmagroum && npm install",
+  "devCommand": "cd lmagroum && npm run dev",
+  "outputDirectory": "lmagroum/.next",
+  "framework": "nextjs",
+  "rootDirectory": "lmagroum"
+}
+
